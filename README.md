@@ -4,7 +4,7 @@ Recommended for local use only.
 You can store passwords in the upper section. Here, you can open the settings menu by clicking the gear icon.
 You can use any words you like as keywords in the input field, but it is recommended to use words that are catchy, 
 easy to remember, or descriptive. 
-(Example: keyword:“amzn” for login credentials associated with https://www.amazon.com/) 
+(Example: keyword:“exmp” for login credentials associated with www.example.io) 
 However, you can also use a plain link as a keyword.
 
 The middle section allows you to retrieve, change or delete stored passwords based on keywords.
